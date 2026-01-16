@@ -1,0 +1,261 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Karla", sans-serif;
+  overflow: hidden;
+}
+
+.main {
+  display: flex;
+  height: 1400px;
+}
+
+.card-form,
+label {
+  display: flex;
+  flex-direction: column;
+}
+
+.left {
+  width: 35%;
+  background-image: url("images/bg-main-desktop.png");
+  background-size: cover;
+}
+
+.right {
+  width: 65%;
+}
+
+.card-form {
+  width: 50%;
+  margin: 20% auto;
+}
+
+.holder {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2px;
+  justify-content: space-between;
+}
+
+#name,
+#number,
+#month,
+#year,
+#cvc {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 10px;
+  border: 2px solid rgb(207, 202, 202);
+  margin-top: 10px;
+}
+#name,
+#number {
+  width: 100%;
+}
+#month,
+#year {
+  width: 100%;
+}
+
+.hold-exp {
+  display: flex;
+  gap: 10%;
+}
+
+label {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.submit-btn {
+  background-color: #220930;
+  color: white;
+  padding-top: 12px;
+  padding-bottom: 15px;
+  border-radius: 15px;
+  border: none;
+  margin-top: 15px;
+  width: 100%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #2d0c3f;
+}
+
+input {
+  padding-left: 10px;
+}
+input::placeholder {
+  padding-left: 10px;
+}
+
+.front-card {
+  background-image: url("images/bg-card-front.png");
+
+  top: 20%;
+  left: 16%;
+}
+
+.front-card,
+.back-card {
+  position: absolute;
+  border-radius: 10px;
+  height: 200px;
+  padding: 10px 40px;
+  background-size: cover;
+  width: 340px;
+}
+.back-card {
+  background-image: url("images/bg-card-back.png");
+  top: 50%;
+  left: 22%;
+}
+
+.name-holder {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5%;
+}
+
+.card-holder {
+  margin-top: 20%;
+}
+
+.card-no {
+  font-size: 25px;
+}
+
+.card-no,
+.expiry,
+.name-card {
+  color: white;
+}
+
+.logo {
+  margin-top: 10px;
+}
+
+.cvc {
+  position: absolute;
+  top: 45%;
+  left: 85%;
+  color: white;
+}
+input:focus {
+  outline: 2px solid #61416f;
+  outline-offset: -2px;
+}
+
+.error-field {
+  color: red;
+  margin-top: 5px;
+}
+
+@media screen and (max-width: 1024px) {
+  .left {
+    width: 45%;
+  }
+
+  .right {
+    width: 55%;
+  }
+
+  .front-card {
+    top: 15%;
+  }
+}
+
+@media screen and (max-width: 912px) {
+  .main {
+    flex-direction: column;
+  }
+
+  .left {
+    height: 30%;
+    width: 100%;
+  }
+
+  .right {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .front-card {
+    top: 25%;
+    z-index: 1000;
+  }
+
+  .back-card {
+    top: 15%;
+    left: 35%;
+  }
+
+  #name,
+  #number,
+  .submit-btn {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .left {
+    height: 20%;
+  }
+
+  .right {
+    height: 35%;
+  }
+
+  .front-card {
+    top: 20%;
+    left: 5%;
+  }
+
+  .back-card {
+    top: 5%;
+  }
+
+  .front-card,
+  .back-card {
+    width: 320px;
+  }
+
+  .card-no {
+    font-size: 20px;
+  }
+  .card-form {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .front-card,
+  .back-card {
+    height: 180px;
+  }
+
+  .back-card {
+    left: 15%;
+    top: 10%;
+  }
+
+  .left {
+    height: 18%;
+  }
+
+  .right {
+    height: 40%;
+  }
+}
